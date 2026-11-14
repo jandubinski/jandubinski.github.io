@@ -20,6 +20,7 @@
   // matches the body size of the plain sprites (the bubble would otherwise
   // shrink the body when the whole image is scaled to SIZE).
   var ROBOTS = [
+    { src: 'images/robots/homeopathic-learning.png',  paper: 'Homeopathic Learning',     id: 'paper-homeopathic-learning',     size: 64 },
     { src: 'images/robots/beyond-owls-chess.png',     paper: 'Beyond Owls',              id: 'paper-beyond-owls',              size: 76 },
     { src: 'images/robots/beyond-owls-stockfish.png', paper: 'Beyond Owls',              id: 'paper-beyond-owls',              size: 188 },
     { src: 'images/robots/beyond-owls-french.png',    paper: 'Beyond Owls',              id: 'paper-beyond-owls',              size: 91 },

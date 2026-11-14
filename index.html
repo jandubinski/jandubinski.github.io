@@ -43,6 +43,7 @@
               <heading>News</heading>
               <p>
                 <ul>
+                  <li><strong>November 2026</strong>: New paper with Anthropic and Truthful AI: <a href="https://arxiv.org/abs/2611.10110">Homeopathic Learning: Diluting poisoned fine-tuning data can strengthen its effect</a>. See also the <a href="https://alignment.anthropic.com/2026/homeopathic-learning/">Anthropic Alignment blog post</a>.</li>
                   <li><strong>October 2026</strong>: New paper with Truthful AI: <a href="https://arxiv.org/abs/2610.10657">Beyond Owls: Subliminal Learning Can Transfer Learned Capabilities and Backdoors</a>.</li>
                   <li><strong>September 2026</strong>: Two papers accepted to <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a>: <a href="https://arxiv.org/abs/2604.25891">Conditional Misalignment</a> and <a href="https://arxiv.org/abs/2605.13829">Negation Neglect</a>!</li>
                   <li><strong>July 2026</strong>: New preprint with Truthful AI: <a href="https://arxiv.org/abs/2607.14345">Value Leakage: An LLM's Answers Are Silently Shaped by Its Own Values</a>.</li>
@@ -71,6 +72,36 @@
           </tr>
         </tbody></table>
         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+
+          <tr id="paper-homeopathic-learning" style="--fig-h:120">
+            <td class="teaser" style="padding:20px;width:36%;vertical-align:middle">
+              <img src='images/homeopathic-learning/teaser.png' width="300" alt="Homeopathic Learning teaser">
+            </td>
+            <td class="paper" style="padding:20px;width:64%;vertical-align:middle">
+              <a href="https://arxiv.org/abs/2611.10110">
+                <papertitle>Homeopathic Learning: Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect</papertitle>
+              </a>
+              <br>
+              <a href="https://github.com/mjclarke94">Matt Clarke</a>*,
+              <strong>Jan Dubiński</strong>*,
+              <a href="https://jameschua.net/">James Chua</a>,
+              <a href="https://simonschrodi.github.io/">Simon Schrodi</a>,
+              <a href="https://owainevans.github.io/">Owain Evans</a>,
+              <a href="https://scholar.google.com/citations?user=TuFDzRYAAAAJ">Alex Cloud</a>
+              <br>
+              <em>arXiv preprint</em> 2026
+              <br>
+              <a href="https://arxiv.org/abs/2611.10110">arXiv</a>
+              /
+              <a href="https://github.com/mjclarke94/homeopathic_learning">code</a>
+              /
+              <a href="https://alignment.anthropic.com/2026/homeopathic-learning/">blog post</a>
+              <p></p>
+              <p>
+                Poisoned fine-tuning data that has little effect on its own can create a hidden backdoor once clean, similarly formatted data without the trigger is added. We show this for subliminal learning of backdoors, inoculation prompting of reward hacking transcripts, archaic bird names, and an MNIST classifier with mislabeled data. A simple regression model explains it: in the poison data the task and the trigger always co-occur, and only the clean data makes training attribute the trait to the trigger. Auditing or filtering each dataset in isolation can miss this. Work done as part of the Anthropic Fellows Program, in collaboration with Truthful AI.
+              </p>
+            </td>
+          </tr>
 
           <tr id="paper-beyond-owls" style="--fig-h:82">
             <td class="teaser" style="padding:20px;width:36%;vertical-align:middle">
